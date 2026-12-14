@@ -1,0 +1,12 @@
+{
+  "owner": "Aline",
+  "balance": 36030,
+  "transactions": [
+    { "id": "1", "type": "receive", "amount": 50000, "fee": 0, "date": "2026-10-02T08:15:00.000Z", "contact": "Alice" },
+    { "id": "2", "type": "send", "amount": 5000, "fee": 100, "date": "2026-10-10T12:00:00.000Z", "contact": "Alice" },
+    { "id": "3", "type": "withdraw", "amount": 20000, "fee": 250, "date": "2026-11-03T09:30:00.000Z", "agentCode": "A123" },
+    { "id": "4", "type": "airtime", "amount": 1000, "fee": 20, "date": "2026-11-15T17:45:00.000Z", "phone": "0788000000" },
+    { "id": "5", "type": "send", "amount": 2500, "fee": 100, "date": "2026-12-01T10:00:00.000Z", "contact": "Bob" },
+    { "id": "6", "type": "receive", "amount": 15000, "fee": 0, "date": "2026-12-05T14:20:00.000Z", "contact": "Alice" }
+  ]
+}
